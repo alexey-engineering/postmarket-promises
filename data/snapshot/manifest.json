@@ -1,0 +1,10 @@
+{
+  "source": {
+    "url": "https://www.fda.gov/media/71024/download?attachment",
+    "file": "pmc/pmrpmc_commitments.txt",
+    "modified": "2026-10-30"
+  },
+  "source_sha256": "9e47ae90a1a71e2af020f911aaabee483efbf75946180acec98aca14258d52bb",
+  "rows": 2576,
+  "snapshot_sha256": "cfa7c1bbc66e179e4801a5582873fb0478caead560baf3b33fc9eed0688ee056"
+}

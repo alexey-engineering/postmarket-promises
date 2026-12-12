@@ -1,0 +1,609 @@
+{
+  "release": "2026-10-30",
+  "overview": {
+    "records": 2576,
+    "studies": 2372,
+    "submitted": 259,
+    "closed_last_year": 372,
+    "owed": 1741,
+    "late_status": 611,
+    "with_deadline": 1706,
+    "past_first": 439,
+    "past_published": 339,
+    "past_but_on_time": 76,
+    "late_before_deadline": 241,
+    "over_1_year": 272,
+    "over_5_years": 96,
+    "over_6_months": 349,
+    "companies": 331
+  },
+  "past_first_share": 0.257327,
+  "past_first_ci": [
+    0.216769,
+    0.307692
+  ],
+  "past_published_share": 0.19871,
+  "grace_share": 0.204572,
+  "late_status_share": 0.350948,
+  "late_status_ci": [
+    0.307306,
+    0.4
+  ],
+  "median_years_past": 1.828884,
+  "pediatric": {
+    "published_share": 0.215412,
+    "published_ci": [
+      0.160965,
+      0.275985
+    ],
+    "first_share": 0.390543,
+    "first_ci": [
+      0.315378,
+      0.469526
+    ],
+    "ceiling": 0.423818,
+    "extended": 147,
+    "recovered": 125,
+    "not_recovered": 22,
+    "moved": 126,
+    "mean_years_added": 3.516009
+  },
+  "company_effect": {
+    "observed_over_chance": 1.309793,
+    "p": 0.0002,
+    "products": 698
+  },
+  "concentration": {
+    "companies_half_owed": 35,
+    "companies_half_late": 35,
+    "companies": 331
+  },
+  "adjusted_before_deadline": [
+    {
+      "term": "Pediatric Research Equity Act",
+      "or": 1.508994,
+      "low": 1.049915,
+      "high": 2.168807
+    },
+    {
+      "term": "Accelerated Approval",
+      "or": 0.349311,
+      "low": 0.112241,
+      "high": 1.087109
+    },
+    {
+      "term": "506B PMC",
+      "or": 0.317872,
+      "low": 0.180887,
+      "high": 0.558592
+    },
+    {
+      "term": "Per 5 years left",
+      "or": 0.711822,
+      "low": 0.559098,
+      "high": 0.906265
+    },
+    {
+      "term": "CDER",
+      "or": 7.108342,
+      "low": 2.389822,
+      "high": 21.143216
+    }
+  ],
+  "adjusted_all": [
+    {
+      "term": "Pediatric Research Equity Act",
+      "or": 1.344648,
+      "low": 0.978088,
+      "high": 1.848584
+    },
+    {
+      "term": "Accelerated Approval",
+      "or": 0.560696,
+      "low": 0.308632,
+      "high": 1.018625
+    },
+    {
+      "term": "506B PMC",
+      "or": 0.447385,
+      "low": 0.297145,
+      "high": 0.673587
+    },
+    {
+      "term": "Per 5 years left",
+      "or": 0.180459,
+      "low": 0.125227,
+      "high": 0.260051
+    },
+    {
+      "term": "CDER",
+      "or": 5.84832,
+      "low": 2.605982,
+      "high": 13.12474
+    }
+  ],
+  "statuses": [
+    {
+      "status": "Delayed",
+      "studies": 603
+    },
+    {
+      "status": "Ongoing",
+      "studies": 575
+    },
+    {
+      "status": "Pending",
+      "studies": 555
+    },
+    {
+      "status": "Fulfilled",
+      "studies": 264
+    },
+    {
+      "status": "Submitted",
+      "studies": 259
+    },
+    {
+      "status": "Released",
+      "studies": 108
+    },
+    {
+      "status": "Terminated",
+      "studies": 8
+    }
+  ],
+  "timeline": [
+    {
+      "year": 2018,
+      "late": 47,
+      "on_time": 1
+    },
+    {
+      "year": 2019,
+      "late": 10,
+      "on_time": 1
+    },
+    {
+      "year": 2020,
+      "late": 18,
+      "on_time": 0
+    },
+    {
+      "year": 2021,
+      "late": 25,
+      "on_time": 2
+    },
+    {
+      "year": 2022,
+      "late": 34,
+      "on_time": 3
+    },
+    {
+      "year": 2023,
+      "late": 32,
+      "on_time": 4
+    },
+    {
+      "year": 2024,
+      "late": 41,
+      "on_time": 4
+    },
+    {
+      "year": 2025,
+      "late": 81,
+      "on_time": 10
+    },
+    {
+      "year": 2026,
+      "late": 91,
+      "on_time": 105
+    },
+    {
+      "year": 2027,
+      "late": 45,
+      "on_time": 224
+    },
+    {
+      "year": 2028,
+      "late": 53,
+      "on_time": 163
+    },
+    {
+      "year": 2029,
+      "late": 34,
+      "on_time": 148
+    },
+    {
+      "year": 2030,
+      "late": 27,
+      "on_time": 98
+    },
+    {
+      "year": 2031,
+      "late": 23,
+      "on_time": 80
+    },
+    {
+      "year": 2032,
+      "late": 43,
+      "on_time": 259
+    }
+  ],
+  "types": [
+    {
+      "type": "Pediatric Research Equity Act",
+      "studies": 573,
+      "with_deadline": 571,
+      "late": 285,
+      "late_share": 0.497382,
+      "past_published": 123,
+      "past_first": 223,
+      "published_share": 0.215412,
+      "first_share": 0.390543,
+      "first_low": 0.315378,
+      "first_high": 0.469526
+    },
+    {
+      "type": "Accelerated Approval",
+      "studies": 91,
+      "with_deadline": 89,
+      "late": 22,
+      "late_share": 0.241758,
+      "past_published": 23,
+      "past_first": 23,
+      "published_share": 0.258427,
+      "first_share": 0.258427,
+      "first_low": 0.169803,
+      "first_high": 0.370009
+    },
+    {
+      "type": "506B PMC",
+      "studies": 336,
+      "with_deadline": 324,
+      "late": 78,
+      "late_share": 0.232143,
+      "past_published": 69,
+      "past_first": 69,
+      "published_share": 0.212963,
+      "first_share": 0.212963,
+      "first_low": 0.152848,
+      "first_high": 0.281694
+    },
+    {
+      "type": "505 (o)(3)",
+      "studies": 723,
+      "with_deadline": 721,
+      "late": 225,
+      "late_share": 0.311203,
+      "past_published": 124,
+      "past_first": 124,
+      "published_share": 0.171983,
+      "first_share": 0.171983,
+      "first_low": 0.128341,
+      "first_high": 0.227358
+    }
+  ],
+  "companies": [
+    {
+      "company_key": "salix",
+      "studies": 19,
+      "late": 19,
+      "late_share": 1.0,
+      "past_first": 19,
+      "products": 6
+    },
+    {
+      "company_key": "azurity",
+      "studies": 22,
+      "late": 20,
+      "late_share": 0.909091,
+      "past_first": 18,
+      "products": 13
+    },
+    {
+      "company_key": "takeda",
+      "studies": 20,
+      "late": 13,
+      "late_share": 0.65,
+      "past_first": 10,
+      "products": 12
+    },
+    {
+      "company_key": "gilead",
+      "studies": 17,
+      "late": 7,
+      "late_share": 0.411765,
+      "past_first": 5,
+      "products": 8
+    },
+    {
+      "company_key": "janssen",
+      "studies": 40,
+      "late": 14,
+      "late_share": 0.35,
+      "past_first": 6,
+      "products": 15
+    },
+    {
+      "company_key": "pfizer",
+      "studies": 52,
+      "late": 18,
+      "late_share": 0.346154,
+      "past_first": 8,
+      "products": 13
+    },
+    {
+      "company_key": "regeneron",
+      "studies": 16,
+      "late": 5,
+      "late_share": 0.3125,
+      "past_first": 2,
+      "products": 8
+    },
+    {
+      "company_key": "abbvie",
+      "studies": 56,
+      "late": 16,
+      "late_share": 0.285714,
+      "past_first": 6,
+      "products": 13
+    },
+    {
+      "company_key": "vanda",
+      "studies": 22,
+      "late": 6,
+      "late_share": 0.272727,
+      "past_first": 2,
+      "products": 4
+    },
+    {
+      "company_key": "astrazeneca",
+      "studies": 36,
+      "late": 9,
+      "late_share": 0.25,
+      "past_first": 3,
+      "products": 13
+    },
+    {
+      "company_key": "novartis",
+      "studies": 65,
+      "late": 16,
+      "late_share": 0.246154,
+      "past_first": 14,
+      "products": 19
+    },
+    {
+      "company_key": "eli lilly",
+      "studies": 53,
+      "late": 13,
+      "late_share": 0.245283,
+      "past_first": 3,
+      "products": 12
+    },
+    {
+      "company_key": "bristol myers squibb",
+      "studies": 49,
+      "late": 11,
+      "late_share": 0.22449,
+      "past_first": 5,
+      "products": 12
+    },
+    {
+      "company_key": "sanofi",
+      "studies": 25,
+      "late": 5,
+      "late_share": 0.2,
+      "past_first": 2,
+      "products": 9
+    },
+    {
+      "company_key": "chiesi",
+      "studies": 16,
+      "late": 3,
+      "late_share": 0.1875,
+      "past_first": 3,
+      "products": 6
+    },
+    {
+      "company_key": "genentech",
+      "studies": 38,
+      "late": 7,
+      "late_share": 0.184211,
+      "past_first": 4,
+      "products": 16
+    },
+    {
+      "company_key": "ucb",
+      "studies": 21,
+      "late": 3,
+      "late_share": 0.142857,
+      "past_first": 2,
+      "products": 6
+    },
+    {
+      "company_key": "merck sharp",
+      "studies": 25,
+      "late": 3,
+      "late_share": 0.12,
+      "past_first": 5,
+      "products": 12
+    },
+    {
+      "company_key": "daiichi sankyo",
+      "studies": 17,
+      "late": 2,
+      "late_share": 0.117647,
+      "past_first": 2,
+      "products": 4
+    },
+    {
+      "company_key": "novo nordisk",
+      "studies": 33,
+      "late": 3,
+      "late_share": 0.090909,
+      "past_first": 2,
+      "products": 9
+    },
+    {
+      "company_key": "glaxosmithkline",
+      "studies": 37,
+      "late": 3,
+      "late_share": 0.081081,
+      "past_first": 2,
+      "products": 14
+    },
+    {
+      "company_key": "springworks therapeutics",
+      "studies": 15,
+      "late": 1,
+      "late_share": 0.066667,
+      "past_first": 2,
+      "products": 3
+    },
+    {
+      "company_key": "modernatx",
+      "studies": 31,
+      "late": 0,
+      "late_share": 0.0,
+      "past_first": 0,
+      "products": 4
+    }
+  ],
+  "oldest": [
+    {
+      "study_id": "187-7",
+      "product": "Kinlytic (Urokinase)",
+      "company_key": "microbix biosystems",
+      "type": "506B PMC",
+      "status": "Delayed",
+      "first_due": "2004-12-31",
+      "years_past": 21.828884
+    },
+    {
+      "study_id": "1739-1",
+      "product": "Zanaflex (Tizanidine Hydrochloride)",
+      "company_key": "legacy sezc",
+      "type": "Pediatric Research Equity Act",
+      "status": "Delayed",
+      "first_due": "2005-12-31",
+      "years_past": 20.829569
+    },
+    {
+      "study_id": "810-1",
+      "product": "Zegerid (Omeprazole and Sodium Bicarbonate)",
+      "company_key": "salix",
+      "type": "Pediatric Research Equity Act",
+      "status": "Delayed",
+      "first_due": "2007-07-15",
+      "years_past": 19.293634
+    },
+    {
+      "study_id": "810-2",
+      "product": "Zegerid (Omeprazole and Sodium Bicarbonate)",
+      "company_key": "salix",
+      "type": "Pediatric Research Equity Act",
+      "status": "Delayed",
+      "first_due": "2007-07-15",
+      "years_past": 19.293634
+    },
+    {
+      "study_id": "59-1",
+      "product": "Nexium (Esomeprazole Magnesium)",
+      "company_key": "astrazeneca",
+      "type": "Pediatric Research Equity Act",
+      "status": "Delayed",
+      "first_due": "2008-06-30",
+      "years_past": 18.332649
+    },
+    {
+      "study_id": "1440-2",
+      "product": "Oraqix (Lidocaine and Prilocaine)",
+      "company_key": "dentsply",
+      "type": "Pediatric Research Equity Act",
+      "status": "Delayed",
+      "first_due": "2008-12-19",
+      "years_past": 17.861739
+    },
+    {
+      "study_id": "1584-1",
+      "product": "Zegerid (Omeprazole and Sodium Bicarbonate)",
+      "company_key": "salix",
+      "type": "Pediatric Research Equity Act",
+      "status": "Delayed",
+      "first_due": "2008-12-26",
+      "years_past": 17.842574
+    },
+    {
+      "study_id": "2656-3",
+      "product": "Oncaspar (pegaspargase)",
+      "company_key": "servier",
+      "type": "506B PMC",
+      "status": "Terminated",
+      "first_due": "2008-12-31",
+      "years_past": 17.828884
+    },
+    {
+      "study_id": "1258-1",
+      "product": "Cleviprex (Clevidipine Butyrate)",
+      "company_key": "chiesi",
+      "type": "Pediatric Research Equity Act",
+      "status": "Delayed",
+      "first_due": "2011-08-01",
+      "years_past": 15.247091
+    },
+    {
+      "study_id": "1579-1",
+      "product": "Nexiclon XR (Clonidine)",
+      "company_key": "tris",
+      "type": "Pediatric Research Equity Act",
+      "status": "Delayed",
+      "first_due": "2011-12-03",
+      "years_past": 14.907598
+    },
+    {
+      "study_id": "1579-2",
+      "product": "Nexiclon XR (Clonidine)",
+      "company_key": "tris",
+      "type": "506B PMC",
+      "status": "Delayed",
+      "first_due": "2011-12-03",
+      "years_past": 14.907598
+    },
+    {
+      "study_id": "1464-1",
+      "product": "Apriso (Mesalamine)",
+      "company_key": "salix",
+      "type": "Pediatric Research Equity Act",
+      "status": "Delayed",
+      "first_due": "2013-06-01",
+      "years_past": 13.412731
+    },
+    {
+      "study_id": "1635-1",
+      "product": "Oravig (Miconazole)",
+      "company_key": "galt",
+      "type": "Pediatric Research Equity Act",
+      "status": "Delayed",
+      "first_due": "2014-03-31",
+      "years_past": 12.583162
+    },
+    {
+      "study_id": "1755-2",
+      "product": "Phoslyra (Calcium Acetate)",
+      "company_key": "fresenius medical care renal therapies group",
+      "type": "506B PMC",
+      "status": "Delayed",
+      "first_due": "2014-03-31",
+      "years_past": 12.583162
+    },
+    {
+      "study_id": "1551-2",
+      "product": "Sprix (Ketorolac Tromethamine)",
+      "company_key": "cosette",
+      "type": "Pediatric Research Equity Act",
+      "status": "Delayed",
+      "first_due": "2014-05-31",
+      "years_past": 12.416153
+    }
+  ]
+}
